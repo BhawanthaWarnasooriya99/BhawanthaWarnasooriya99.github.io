@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasindu Warnasooriya — Software QA Engineer</title>
+  <meta name="claude:search" content="Personal portfolio website of a software QA engineer. Visitors read about work experience, test automation skills, projects, certifications and education, and find contact links. Clean developer-style one-page site with an animated test-runner terminal, stat cards, a career timeline and light and dark modes. Also known as a resume site or CV page." />
+  <meta name="description" content="Pasindu Warnasooriya, Software QA Engineer specialising in Playwright, Selenium, API and AI testing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav id="siteNav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="mono accent status"><span class="dot"></span> Open to opportunities</p>
+        <h1 id="heroName"></h1>
+        <h2 id="heroHeadline"></h2>
+        <p class="lead" id="heroTagline"></p>
+        <div class="hero-actions" id="heroActions"></div>
+      </div>
+      <div class="terminal" aria-label="Test run summary">
+        <div class="term-bar"><span></span><span></span><span></span><em class="mono">npx playwright test</em></div>
+        <pre class="mono term-body" id="terminal"></pre>
+      </div>
+    </section>
+
+    <section class="container stats" id="stats"></section>
+
+    <section id="about" class="container section">
+      <h3 class="section-title"><span class="mono accent">01.</span> About</h3>
+      <div id="aboutText" class="about"></div>
+    </section>
+
+    <section id="experience" class="container section">
+      <h3 class="section-title"><span class="mono accent">02.</span> Experience</h3>
+      <div id="experienceList" class="timeline"></div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h3 class="section-title"><span class="mono accent">03.</span> Skills</h3>
+      <div id="skillGroups" class="skills"></div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h3 class="section-title"><span class="mono accent">04.</span> Projects</h3>
+      <div id="projectGrid" class="grid"></div>
+    </section>
+
+    <section id="credentials" class="container section">
+      <h3 class="section-title"><span class="mono accent">05.</span> Certifications &amp; Education</h3>
+      <div class="cred-cols">
+        <div>
+          <h4 class="sub">Certifications</h4>
+          <ul id="certList" class="list"></ul>
+        </div>
+        <div>
+          <h4 class="sub">Education</h4>
+          <div id="educationList" class="education"></div>
+          <h4 class="sub">Activities</h4>
+          <div id="activities" class="tags"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h3 class="section-title"><span class="mono accent">06.</span> Get in touch</h3>
+      <p class="lead">Looking for a QA engineer who cares about quality from the first test case to the last release? Let's talk.</p>
+      <p class="mono accent contact-email" id="contactEmail"></p>
+      <div class="hero-actions" id="contactActions"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p id="footerText"></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
